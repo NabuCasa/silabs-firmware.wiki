@@ -40,12 +40,15 @@ If you are using Home Assistant Yellow, use `/dev/ttyAMA1` as the serial path.
 ## Run firmware update
 
 ```
-cd silabs-firmware
-universal-silabs-flasher --device <serial-path> --baudrate 115200 --bootloader-baudrate 115200 flash --allow-cross-flashing --firmware <firmware-file>
+$ cd silabs-firmware
+$ universal-silabs-flasher --device <serial-path> --baudrate 115200 --bootloader-baudrate 115200 \
+    flash --allow-cross-flashing --firmware <firmware-file>
 ```
 
 E.g. to flash the EmberZNet firmware on a SkyConnect, use:
 ```
-universal-silabs-flasher --device /dev/serial/by-id/usb-Nabu_Casa_SkyConnect_v1.0_d84340ed5e83eb11b65865deb6d59897-if00-port0 --baudrate 115200 --bootloader-baudrate 115200 flash --allow-cross-flashing --firmware EmberZNet/beta/NabuCasa_SkyConnect_EZSP_v7.1.3.0_ncp-uart-hw_115200.gbl
+$ universal-silabs-flasher --device /dev/serial/by-id/usb-Nabu_Casa_SkyConnect_v1.0_d84340ed5e83eb11b65865deb6d59897-if00-port0 \
+    --baudrate 115200 --bootloader-baudrate 115200 \
+    flash --allow-cross-flashing --firmware EmberZNet/beta/NabuCasa_SkyConnect_EZSP_v7.1.3.0_ncp-uart-hw_115200.gbl
 ```
 
