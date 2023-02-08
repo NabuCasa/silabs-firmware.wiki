@@ -52,6 +52,8 @@ EZSP_CONFIG_GP_SINK_TABLE_SIZE=0
 
 Note: firmware 7.1.3.0 uses `CONFIG_NEIGHBOR_TABLE_SIZE=16`. This has been fixed in 7.1.4.0 and later.
 
+Firmware 7.2.1.0 uses `CONFIG_MAC_FILTER_TABLE_SIZE=15` (new default in EmberZNet 7.2.1.0).
+
 ## Yellow
 
 All Home Assistant Yellow ship with EmberZNet version 6.10.3.0 and the following configuration:
@@ -149,6 +151,5 @@ CONFIG_GP_PROXY_TABLE_SIZE=5
 EZSP_CONFIG_GP_SINK_TABLE_SIZE=0
 ```
 
-
-
+Firmware 7.2.1.0 uses `CONFIG_MAC_FILTER_TABLE_SIZE=15` (new default in EmberZNet 7.2.1.0).
 
