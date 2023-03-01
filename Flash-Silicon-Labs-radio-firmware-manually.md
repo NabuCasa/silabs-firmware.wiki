@@ -6,7 +6,7 @@ This page describes how-to manually flash the firmware's provided by this reposi
 
 ## Preparation
 
-Install the [universal-silabs-flasher](https://github.com/puddly/universal-silabs-flasher/) available on the PyPI:
+Install the [universal-silabs-flasher](https://github.com/NabuCasa/universal-silabs-flasher) available on the PyPI:
 
 ```
 $ pip install universal-silabs-flasher
